@@ -1,0 +1,7 @@
+from collections import Counter, defaultdict
+a = ['bat', 'nat', 'tan', 'ate', 'eat', 'tea']
+res = defaultdict(list)
+for word in a:
+    key = tuple(sorted(Counter(word).items()))
+    res[key].append(word)
+print(list(res.values()))
