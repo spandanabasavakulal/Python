@@ -1,29 +1,22 @@
-// C++ program to check if a triangle 
-// of positive area is possible with
-// the given angles
-#include <bits/stdc++.h> 
-using namespace std; 
+# Python program to check if a triangle 
+# of positive area is possible with
+# the given angles
 
-string isTriangleExists(int a, int b, int c)
-{
-    // Checking if the sum of three 
-    // angles is 180 and none of 
-    // the angles is zero
-    if(a != 0 && b != 0 && c != 0 && (a + b + c)== 180)
-        // Checking if sum of any two angles
-        // is greater than equal to the third one
-        if((a + b)>= c || (b + c)>= a || (a + c)>= b)
-            return "YES";
-        else
-            return "NO";
-    else
-        return "NO";
-}
-// Driver Code
-int main()
-{
-int a=50, b=60, c = 70;
-cout << isTriangleExists(a, b, c) << endl;
-return 0;
-}
-// This code is contributed by mits
+def isTriangleExists(a, b, c):
+    # Checking if the sum of three 
+    # angles is 180 and none of 
+    # the angles is zero
+    if(a != 0 and b != 0 and c != 0 and (a + b + c)== 180):
+        # Checking if sum of any two angles
+        # is greater than equal to the third one
+        if((a + b)>= c or (b + c)>= a or (a + c)>= b):
+            return "YES"
+        else:
+            return "NO"
+    else:
+        return "NO"
+
+# Driver Code
+a, b, c = 50, 60, 70
+
+print(isTriangleExists(50, 60, 70))
